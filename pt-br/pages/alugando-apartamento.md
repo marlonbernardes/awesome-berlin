@@ -36,6 +36,8 @@ residência)
 
 O maior site de procura é o [ImmobilienScout24](https://www.immobilienscout24.de). Apesar de estar disponível apenas em alemão, se você usar o Google Translate, não deverá encontrar grandes problemas para navegar. Você pode buscar por área, quantidade de cômodos *(Zimmer)* e pelo preço. Outra funcionalidade interessante é que, quando se está logado, é possível visualizar a média de euros/m2 em comparação a imóveis semelhantes na mesma área.
 
+[Homelander](https://github.com/B1Z0N/homelander) – Aplicativo gratuito, de código aberto e fácil de usar para automatizar candidaturas a apartamentos no ImmoScout24.
+
 Pelo próprio site você pode mandar seu interesse ao locador e esperar sua resposta (geralmente já com a data de visita).
 Use o template abaixo para mandar sua mensagem de interesse para visitar o apartamento:<sup>1</sup>
 <pre>
